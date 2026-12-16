@@ -152,7 +152,7 @@ A node that matches more than one entry is skipped and an error is logged.
 
 | Value                                     | Description                                                             | Default                       |
 | ----------------------------------------- | ----------------------------------------------------------------------- | ----------------------------- |
-| `image.repository`                        | Container image repository                                              | `ghcr.io/josh/kube-ups-taint` |
+| `image.repository`                        | Container image repository                                              | `kube-ups-taint`              |
 | `image.tag`                               | Container image tag                                                     | Chart `appVersion`            |
 | `image.pullPolicy`                        | Image pull policy                                                       | `IfNotPresent`                |
 | `replicaCount`                            | Number of controller replicas                                           | `1`                           |

@@ -2,7 +2,8 @@ nameOverride: ""
 fullnameOverride: ""
 
 image:
-  repository: ghcr.io/josh/kube-ups-taint
+  # No image is published. Build one from the Dockerfile and push it to your own registry.
+  repository: kube-ups-taint
   tag: ""
   pullPolicy: IfNotPresent
 
