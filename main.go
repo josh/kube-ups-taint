@@ -237,7 +237,7 @@ func loadConfig() (config, error) {
 	}, nil
 }
 
-var version = "0.1.4"
+var version = "0.1.5"
 
 const fieldManager = "kube-ups-taint"
 
